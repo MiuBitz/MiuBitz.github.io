@@ -6,7 +6,20 @@ export interface Project {
   github: string;
   featured: boolean;
   category: "Web App" | "Desktop Utility" | "Developer Tool";
-  iconName: "faceSmile" | "compress" | "qrcode" | "book" | "video" | "music" | "penNib" | "wandMagicSparkles";
+  iconName:
+    | "faceSmile"
+    | "compress"
+    | "qrcode"
+    | "book"
+    | "video"
+    | "music"
+    | "penNib"
+    | "wandMagicSparkles"
+    | "palette"
+    | "filePdf"
+    | "cube"
+    | "clock"
+    | "film";
 }
 
 export const projects: Project[] = [
@@ -21,11 +34,11 @@ export const projects: Project[] = [
     iconName: "faceSmile",
   },
   {
-    id: "webp-optimizer",
-    name: "WebP Image Optimizer",
-    description: "Convert and optimize images to WebP directly in your browser.",
-    website: "https://miubitz.github.io/WebP_Image_Optimizer/",
-    github: "https://github.com/MiuBitz/WebP_Image_Optimizer",
+    id: "image-studio",
+    name: "Image Studio",
+    description: "Optimize, convert and resize WebP, PNG and JPEG images in your browser. Images stay on your device.",
+    website: "https://miubitz.github.io/Image-Studio/",
+    github: "https://github.com/MiuBitz/Image-Studio",
     featured: true,
     category: "Web App",
     iconName: "compress",
@@ -43,9 +56,9 @@ export const projects: Project[] = [
   {
     id: "daily-journal",
     name: "Daily Journal",
-    description: "A lightweight desktop utility for structured daily Markdown journaling.",
-    website: null,
-    github: "https://github.com/MiuBitz/DailyJournal",
+    description: "A minimal Windows tray app for structured daily Markdown journaling.",
+    website: "https://miubitz.github.io/Daily-Journal/",
+    github: "https://github.com/MiuBitz/Daily-Journal",
     featured: true,
     category: "Desktop Utility",
     iconName: "book",
@@ -53,12 +66,62 @@ export const projects: Project[] = [
   {
     id: "recmi",
     name: "RecMi",
-    description: "A minimal and lightweight screen recorder.",
+    description: "A minimal and lightweight screen recorder for Windows.",
     website: null,
     github: "https://github.com/MiuBitz/RecMi",
     featured: true,
     category: "Desktop Utility",
     iconName: "video",
+  },
+  {
+    id: "ink-and-hue",
+    name: "Ink & Hue",
+    description: "Turn a vivid color into a muted illustration tone and copy the flat base color.",
+    website: "https://miubitz.github.io/ink-and-hue/",
+    github: "https://github.com/MiuBitz/ink-and-hue",
+    featured: false,
+    category: "Web App",
+    iconName: "palette",
+  },
+  {
+    id: "pdf-editor",
+    name: "Simple PDF Editor",
+    description: "Fill PDF forms visually in your browser with text, checkmarks, signatures and images.",
+    website: "https://miubitz.github.io/pdf-editor-web/",
+    github: "https://github.com/MiuBitz/pdf-editor-web",
+    featured: false,
+    category: "Web App",
+    iconName: "filePdf",
+  },
+  {
+    id: "web-3d-viewer",
+    name: "Web 3D Viewer",
+    description: "A fast, browser-based viewer for GLB, GLTF, FBX, OBJ and STL 3D models.",
+    website: "https://miubitz.github.io/web-3d-viewer/",
+    github: "https://github.com/MiuBitz/web-3d-viewer",
+    featured: false,
+    category: "Web App",
+    iconName: "cube",
+  },
+  {
+    id: "pomodoro-timer",
+    name: "Pomodoro Timer",
+    description: "A compact Windows Pomodoro widget that stays above your work. A little focus, a little rest.",
+    website: "https://miubitz.github.io/PomodoroTimer/",
+    github: "https://github.com/MiuBitz/PomodoroTimer",
+    featured: false,
+    category: "Desktop Utility",
+    iconName: "clock",
+  },
+  {
+    id: "my-film-diary",
+    name: "My Film Diary",
+    description: "A small Windows editor for your film diary. Remember what you watched and make a website you own.",
+    website: "https://miubitz.github.io/Film-Diary-Editor/",
+    github: "https://github.com/MiuBitz/Film-Diary-Editor",
+    featured: false,
+    category: "Desktop Utility",
+    iconName: "film",
   },
   {
     id: "audio-library-browser",
@@ -73,7 +136,7 @@ export const projects: Project[] = [
   {
     id: "diary-editor",
     name: "Diary Editor",
-    description: "A simple editor for writing and managing diary entries.",
+    description: "A Windows diary app with a built-in drawing workspace for illustrated journal entries.",
     website: null,
     github: "https://github.com/MiuBitz/Diary-Editor",
     featured: false,
@@ -84,7 +147,7 @@ export const projects: Project[] = [
     id: "button-forge",
     name: "ButtonForge",
     description: "Generate hover, pressed, focus, disabled and selected button states from one base color.",
-    website: null,
+    website: "https://miubitz.github.io/ButtonForge/",
     github: "https://github.com/MiuBitz/ButtonForge",
     featured: false,
     category: "Developer Tool",

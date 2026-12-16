@@ -9,6 +9,11 @@ import {
   faMusic,
   faPenNib,
   faWandMagicSparkles,
+  faPalette,
+  faFilePdf,
+  faCube,
+  faClock,
+  faFilm,
   faArrowRight,
   faArrowUpRightFromSquare,
 } from "@fortawesome/free-solid-svg-icons";
@@ -24,6 +29,11 @@ const iconMap = {
   music: faMusic,
   penNib: faPenNib,
   wandMagicSparkles: faWandMagicSparkles,
+  palette: faPalette,
+  filePdf: faFilePdf,
+  cube: faCube,
+  clock: faClock,
+  film: faFilm,
 };
 
 interface ToolCardProps {
